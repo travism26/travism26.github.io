@@ -270,6 +270,14 @@ export default {
   ],
   projects: [
     {
+      name: "Software Factory Dashboard",
+      summary: "Weekly results from harness-lab, my for-fun lab where AI agents turn GitHub issues into reviewed draft PRs and I merge them. Pass rates, rework, cycle time and bad outcomes.",
+      stack: ["Python", "GitHub Actions", "Claude Code"],
+      lang: "Python",
+      tags: ["AI Agents", "DevTools"],
+      url: "/factory/",
+    },
+    {
       name: "GrowBuddy v2",
       summary: "Personal plant-care assistant. Track plants, log care actions, get zone-aware reminders. (Private repo — happy to demo on request.)",
       stack: ["Next.js 15", "React 19", "Chakra v3", "TypeScript", "Express", "PostgreSQL"],
